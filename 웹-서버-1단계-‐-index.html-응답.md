@@ -578,7 +578,7 @@ byte[] body = java.nio.file.Files.readAllBytes(new File("./src/main/resources/st
 
 Throughput과 Latency를 확인하며 성능의 임계점을 찾아 그 직전 값을 설정
 
-[스레드풀 개수 지정을 위한 부하 테스트](https://www.notion.so/2d97b1b63ed680d1b1d7ed7ec875252b?pvs=21) 
+[적정 스레드 크기 산정을 위한 부하 테스트](https://github.com/shinminkyoung1/be-was/wiki/웹-서버-1단계-%E2%80%90-적정-스레드-풀-크기-산정을-위한-부하-테스트) 
 
 ---
 
