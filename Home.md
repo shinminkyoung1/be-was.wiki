@@ -6,3 +6,4 @@ Softeer Bootcamp 7기 학습 Wiki
 * [2025-12-30 (화) - 웹 서버 1단계 - 적정 스레드 크기 산정을 위한 부하 테스트](https://github.com/shinminkyoung1/be-was/wiki/웹-서버-1단계-%E2%80%90-적정-스레드-풀-크기-산정을-위한-부하-테스트)
 * [2025-12-31 (수) - 웹 서버 2단계 - 다양한 컨텐츠 타입 지원](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-2%EB%8B%A8%EA%B3%84-%E2%80%90-%EB%8B%A4%EC%96%91%ED%95%9C-%EC%BB%A8%ED%85%90%EC%B8%A0-%ED%83%80%EC%9E%85-%EC%A7%80%EC%9B%90)
 * [2026-1-1 (목) - 웹 서버 3단계 - GET으로 회원가입](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-3%EB%8B%A8%EA%B3%84-%E2%80%90-GET%EC%9C%BC%EB%A1%9C-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+* [2026-1-2 (금) - 웹 서버 리팩터링](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-%EB%A6%AC%ED%8C%A9%ED%84%B0%EB%A7%81)
