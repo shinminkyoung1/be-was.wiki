@@ -8,3 +8,4 @@ Softeer Bootcamp 7기 학습 Wiki
 * [2026-1-1 (목) - 웹 서버 3단계 - GET으로 회원가입](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-3%EB%8B%A8%EA%B3%84-%E2%80%90-GET%EC%9C%BC%EB%A1%9C-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [2026-1-2 (금) - 웹 서버 리팩터링](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-%EB%A6%AC%ED%8C%A9%ED%84%B0%EB%A7%81)
 * [2026-1-5 (월) - 웹 서버 4단계 - POST로 회원가입](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-4%EB%8B%A8%EA%B3%84-%E2%80%90-POST%EB%A1%9C-%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
+* [2026-1-6 (화) - 웹 서버 5단계 - 쿠키를 이용한 로그인](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-5%EB%8B%A8%EA%B3%84-%E2%80%90-%EC%BF%A0%ED%82%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
