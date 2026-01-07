@@ -10,3 +10,4 @@ Softeer Bootcamp 7기 학습 Wiki
 * [2026-1-5 (월) - 웹 서버 4단계 - POST로 회원가입](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-4%EB%8B%A8%EA%B3%84-%E2%80%90-POST%EB%A1%9C-%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 * [2026-1-6 (화) - 웹 서버 5단계 - 쿠키를 이용한 로그인](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-5%EB%8B%A8%EA%B3%84-%E2%80%90-%EC%BF%A0%ED%82%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [2026-1-7 (수) - 웹 서버 5단계 - 세션 내 자가 관리 로직 (백그라운드 스레드)](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-5%EB%8B%A8%EA%B3%84-%E2%80%90-%EC%84%B8%EC%85%98-%EC%9E%90%EA%B0%80-%EA%B4%80%EB%A6%AC-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84-(%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8A%A4%EB%A0%88%EB%93%9C))
+* [2026-1-7 (수) - 웹 서버 6단계 - 동적인 HTML](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-6%EB%8B%A8%EA%B3%84-%E2%80%90-%EB%8F%99%EC%A0%81%EC%9D%B8-HTML)
