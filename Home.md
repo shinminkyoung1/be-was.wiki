@@ -15,3 +15,4 @@ Softeer Bootcamp 7기 학습 Wiki
 * [2026-1-9 (금) - 웹 서버 리팩터링 (2주차-1)](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-%EB%A6%AC%ED%8C%A9%ED%84%B0%EB%A7%81--(2%EC%A3%BC%EC%B0%A8%E2%80%901))
 * [2026-1-12 (월) - 웹 서버 리팩터링 (2주차-2)](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-%EB%A6%AC%ED%8C%A9%ED%84%B0%EB%A7%81-(2%EC%A3%BC%EC%B0%A8%E2%80%902))
 * [2026-1-13 (화) - 웹 서버 7단계 - 게시판 기능 완성 (1)](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84--7%EB%8B%A8%EA%B3%84-%E2%80%90-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B8%B0%EB%8A%A5-%EC%99%84%EC%84%B1-(1))
+* [2026-1-14 (수) - 웹 서버 7단계 - 게시판 기능 완성 (2)](https://github.com/shinminkyoung1/be-was/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84-7%EB%8B%A8%EA%B3%84-%E2%80%90-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B8%B0%EB%8A%A5-%EC%99%84%EC%84%B1-(2))
