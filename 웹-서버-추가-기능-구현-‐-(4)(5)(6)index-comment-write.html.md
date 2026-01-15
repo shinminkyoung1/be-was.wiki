@@ -69,8 +69,9 @@
 
 
 ## 6. write.html
-    1. **파일을 첨부하지 않으면 글을 입력했더라도 게시물이 작성되지 않도록 함**
-        1. **ArticleWriteHandler 검증 로직 추가**
+
+1. **파일을 첨부하지 않으면 글을 입력했더라도 게시물이 작성되지 않도록 함**
+   1. **ArticleWriteHandler 검증 로직 추가**
             
             ```java
             @Override
@@ -123,8 +124,7 @@
                 </script>
             ```
             
-    
-    **결과**
+**결과**
     
     <img width="948" height="231" alt="스크린샷 2026-01-15 오후 6 27 37" src="https://github.com/user-attachments/assets/1b9cde21-d744-466d-86b6-c569bad157e6" />
 
