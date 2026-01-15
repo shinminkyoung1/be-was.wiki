@@ -126,6 +126,6 @@
             
 **결과**
     
-    <img width="948" height="231" alt="스크린샷 2026-01-15 오후 6 27 37" src="https://github.com/user-attachments/assets/1b9cde21-d744-466d-86b6-c569bad157e6" />
+<img width="948" height="231" alt="스크린샷 2026-01-15 오후 6 27 37" src="https://github.com/user-attachments/assets/1b9cde21-d744-466d-86b6-c569bad157e6" />
 
     
